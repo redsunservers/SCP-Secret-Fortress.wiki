@@ -1,0 +1,8 @@
+* [SCP Wiki](https://firefriendly.fandom.com/wiki/Category:SCP:_Secret_Fortress "Category:SCP: Secret Fortress | DISC-FF Wiki | Fandom")
+* [Custom Map](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Escape Zones](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Escape-Zones "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Filter Logic](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Filter-Logic "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Items](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Items "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Keycards](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Keycards "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Relays](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Relays "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
+  * [Spawn Points](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Spawn-Points "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
