@@ -1,1 +1,1 @@
-See sidebar for information.
+See sidebar for information. This is currently work-in-progress wiki for development.
