@@ -35,3 +35,52 @@ There may be conflicts with team-based filters due to SCPs being on team 0 (Unas
 
 
 # Items
+Items can be placed around the map and can be controlled by the map.
+
+## In Hammer
+Any variant of `prop_dynamic` can be used for item pickups. When a player touches the item `OnUser1` will be sent to the entity. When a player pickups the item `OnUser2` will be sent before the entity is killed. These outputs can be used for creating events when interacting with an item. Items need a specific targetname in order to be considered pickups, `scp_item_#` with # being the item index (see the weapons.cfg) will consider this entity an item that can be picked up. `scp_rand_#` can be used to make the item not guaranteed, a random chance when the round begins will kill this item, being more likely with less players on the server, this type can be useful to scale items with player count.
+
+## In Config
+The index specified in the config is what to use for your map items. `"model"` key is specified to override existing worldmodel an item may have, along with `"skin"` key to override the color. It is recommended that you keep the model in the map the same as the item but it's not required.
+
+## Default Table
+Item | Index | Model | Skin | Info
+---- | ----- | ----- | ---- | ----
+Fireaxe | 192 | Fireaxe |   | Highest damage but lowest fire rate
+Wrench | 197 | Wrench |  | Functions like live TF2 wrench with friendly buildings
+Sledge Hammer | 153 | Homewrecker |  | High damage against breakables
+Frying Pan | 264 | Frying Pan |  | Loud
+Machete | 30758 | Prinny Machete |  | Able to backstab
+Wooden Club | 325 | Boston Baser |  | Highest fire rate but lowest damage
+Meat | 1013 | Ham Shank |  | Doubled random crit chance
+Disarmer | 954 | Memory Maker |  | Able to disarm players
+COM-15 Sidearm | 773 | Pretty Boy's Pocket Pistol |  | Early basic pistol, useful as the first weapon Class-D or Scientists will pick up
+USP | 209 | Pistol |  | A rarer but heavier pistol, less common that it's sister but reliable and accurate
+MP7 | 751 | Cleaner's Carbine |  | A weapon Guards spawn with, a weak automatic weapon
+Project 90 | 1150 | Quickiebomb Launcher |  | A weapon MTF Cadets spawn with, a slightly more powerful automatic weapon
+MTF-E11-SR | 425 | Family Business |  | A weapon other MTF classes spawn with, a powerful automatic weapon but has it's own unique bullet type
+Logicer | 415 | Reserve Shooter |  | A weapon Chaos Insurgency spawn with, a very powerful automatic weapon but halved damage against SCPs
+Shotgun | 199 | Shotgun |  | A unused weapon but deals high amount of damage up close
+Flash Grenade | 1151 | Iron Bomber |  | A grenade that deals little damage but blinds players it hits
+Fragmentation Grenade | 308 | Loch-n-Load |  | A grenade that deals high amount of damage but arms slower
+Micro H.I.D. | 594 | Phlogistinator |  | A single instance weapon usually locked behind a Tier 3 Armory that as a slower charge up but deals massive damage
+Janitor Keycard | 30001 | models/scp_sl/keycard.mdl | 3 | Can open SCP-914
+Scientist Keycard | 30002 | models/scp_sl/keycard.mdl | 8 | Can open most SCP rooms
+Zone Manager Keycard | 30003 | models/scp_sl/keycard.mdl | 10 | Can open SCP-914 and checkpoints
+Research Supervisor Keycard | 30004 | models/scp_sl/keycard.mdl | 5 | Can open most SCP rooms and checkpoints
+Facility Guard Keycard | 30005 | models/scp_sl/keycard.mdl | 5 | Can open SCP-914, checkpoints, and Armory Tier 1
+MTF Cadet Keycard | 30006 | models/scp_sl/keycard.mdl | 9 | Can open most SCP rooms, checkpoints, and Armory Tier 1
+MTF Lieutenant Keycard | 30007 | models/scp_sl/keycard.mdl | 4 | Can open most SCP rooms, checkpoints, exits, and Armory Tier 2
+MTF Commander Keycard | 30008 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
+Containment Engineer Keycard | 30009 | models/scp_sl/keycard.mdl | 0 | Can open all SCP rooms, checkpoints, intercom, and warhead
+Facility Manager Keycard | 30010 | models/scp_sl/keycard.mdl | 1 | Can open all SCP rooms, checkpoints, exists, intercom, and warhead
+Chaos Insurgency Access Device | 30011 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
+O5 Keycard | 30012 | models/scp_sl/keycard.mdl | 7 | Can open **everything**
+Pain Killer | 30013 | models/items/medkit_small.mdl |  | Gives a small health regeneration over time when used
+Health Kit | 30014 | Medium Health Kit |  | Places a medium health kit down, used to restore half health
+Adrenaline | 30015 | models/weapons/c_models/c_uberneedle/c_uberneedle.mdl |  | Gives unlimited sprinting and resistance when used
+Radio | 30016 | models/weapons/w_models/w_sd_sapper.mdl |  | Allows speaking to other players also using radio in a longer distance
+SCP-500 | 30017 | models/items/medkit_small.mdl |  | Instantly restores full health, small health regeneration, and removes some effects
+SCP-207 | 47 | Bonk! The Atomic Punch | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
+SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | Placeholder until actual logic is added
+SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisable when used, able to be reused with a cooldown
