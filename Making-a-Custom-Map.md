@@ -1,29 +1,3 @@
-# Spawn Points
-Each class as their own specific spawn point they'll go to upon spawning in.
-
-## In Hammer
-Normal spawn points are still necessary as a player will spawn at that point before teleporting to their respective spawn point. `info_target` is used to set spawn points of specific classes, like normal spawn points, they should be slightly above the ground to prevent clipping into the ground. The entity's `targetname` determines which class should spawn at that point. Names are specified in the plugin's config and can be changed per map for anything custom.
-
-## In Config
-Each class has a set spawn point, if left blank, it'll default to a normal spawn point. The `"spawn"` key specify the `targetname` of the entity it'll check for, if multiple matches are found, it'll choose one at random for the player. A `StrContains` check will be used so it can find similar matches. _For example: `scp_spawn_scientist` will match with `scp_spawn_s`._ It is possible to modify spawn points by deleting/creating entities as it only checks when a player spawns in and goes to a specific spawn point.
-
-## Default Table
-Classes | Info Target Name | Team Spawn
-------- | ---------------- | ----------
-Spectator | | Blue
-Class-D Personnel | scp_spawn_d | Red
-Chaos Insurgency Agent | scp_spawn_chaos | Red
-Scientist | scp_spawn_s | Blue
-Facility Guard | scp_spawn_g | Blue
-Nine-Tailed Fox (All Ranks) | scp_spawn_mtf | Blue
-SCP-049 | scp_spawn_049 | Red
-SCP-076-2 | scp_spawn_076 | Red
-SCP-096 | scp_spawn_096 | Red
-SCP-106 | scp_spawn_106 | Red
-SCP-173 | scp_spawn_173 | Red
-SCP-939 | scp_spawn_939 | Red
-
-
 # Escape Zones
 Escape zones are necessary is a rescue mode map. They're simple enough to add. To consider a Scientist or Class-D Personal escaped, `TF_COND_TELEPORTED ` (or condition 6) needs to be applied. This can be done with entities such as `trigger_add_tf_player_condition`. You can apply a team filter like `filter_activator_tfteam`. 
 
@@ -83,4 +57,80 @@ Radio | 30016 | models/weapons/w_models/w_sd_sapper.mdl |  | Allows speaking to 
 SCP-500 | 30017 | models/items/medkit_small.mdl |  | Instantly restores full health, small health regeneration, and removes some effects
 SCP-207 | 47 | Bonk! The Atomic Punch | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
 SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | Placeholder until actual logic is added
-SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisable when used, able to be reused with a cooldown
+SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisible when used, able to be reused with a cooldown
+
+
+# Keycards
+Keycards can be used to lock specific areas until a player has a valid keycard for it. A `logic_relay` with a `targetname` called `scp_access_#` with # being the access index. `Trigger` this entity with the player as the activator will return `OnUser1` through `OnUser4`. `OnUser1` if the player have access to level 1, `OnUser2` if the player have access to level 2, `OnUser3` if the player have access to level 3, `OnUser4` if the player does not have any acesss.
+
+## Access Table
+Index | Name | Levels
+----- | ---- | ------
+0 | Containment Chamber Access | 3
+1 | Armory Access | 3
+2 | Exit | 1
+3 | Alpha Warhead | 1
+4 | Checkpoint | 1
+5 | Intercom | 1 
+
+## Keycard Reference
+Keycard | Containment | Armory | Exit | Warhead | Checkpoint | Intercom
+------- | ----------- | ------ | ---- | ------- | ---------- | --------
+Janitor | 1 | 0 | No | No | No | No
+Scientist | 2 | 0 | No | No | No | No
+Zone Manager | 1 | 0 | No | No | Yes | No
+Research Supervisor | 2 | 0 | No | No | Yes | No
+Facility Guard | 1 | 1 | No | No | Yes | No
+MTF Cadet | 2 | 1 | No | No | Yes | No
+MTF Lieutenant | 2 | 2 | Yes | No | Yes | No
+MTF Commander | 2 | 3 | Yes | No | Yes | Yes
+Containment Engineer | 3 | 0 | No | Yes | Yes | Yes
+Facility Manager | 3 | 0 | Yes | Yes | Yes | Yes
+Chaos Insurgency Access Device | 2 | 3 | Yes | No | Yes | Yes
+O5 | 3 | 3 | Yes | Yes | Yes | Yes
+
+![Example of a locked door to SCP-914 that requires Containment Tier 1](https://static.wikia.nocookie.net/firefriendly/images/4/4d/Scp_mapping_access.png/revision/latest/scale-to-width-down/698?cb=20201117203349)
+
+
+# Relays
+Some specific relays if you need information or change an event.
+
+Targetname | Trigger | OnUser1 | OnUser2 | OnUser3 | OnUser4
+---------- | ------- | ------- | ------- | ------- | -------
+scp_access_# | See [Keycards](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Keycards "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki") | Level 1 Access | Level 2 Access | Level 3 Access | No Access
+scp_endmusic | Stops and pause plugin music for all players
+scp_escapepocket | Gives the achievement for escaping SCP-106's pocket dimension to the player
+scp_femur | Kills SCP-106 and gives the achievement for doing so to all alive human players
+scp_floor_# | Changes the floor music the player is on with # being the floor number
+scp_intercom | Player is able to speak to all players, regardless of range, for 15 seconds
+scp_nuke | Gives the achievement for surviving an Alpha Warhead to all alive players
+scp_removecard | Removes a keycard a player is holding or every keycard in a player's inventory
+scp_roundend | | Team 1 Won (Class-D) | Team 2 Won (MTF) | Team 3 Won (SCPs) | Stalemate
+scp_startmusic | Starts or restarts plugin music for all players
+scp_upgrade | Opens SCP-914 menu for upgrading held item for the player
+
+
+# Spawn Points
+Each class as their own specific spawn point they'll go to upon spawning in.
+
+## In Hammer
+Normal spawn points are still necessary as a player will spawn at that point before teleporting to their respective spawn point. `info_target` is used to set spawn points of specific classes, like normal spawn points, they should be slightly above the ground to prevent clipping into the ground. The entity's `targetname` determines which class should spawn at that point. Names are specified in the plugin's config and can be changed per map for anything custom.
+
+## In Config
+Each class has a set spawn point, if left blank, it'll default to a normal spawn point. The `"spawn"` key specify the `targetname` of the entity it'll check for, if multiple matches are found, it'll choose one at random for the player. A `StrContains` check will be used so it can find similar matches. _For example: An entity named `scp_spawn_scientist` will match with `scp_spawn_s`._ It is possible to modify spawn points by deleting/creating entities as it only checks when a player spawns in and goes to a specific spawn point.
+
+## Default Table
+Classes | Info Target Name | Team Spawn
+------- | ---------------- | ----------
+Spectator | | Blue
+Class-D Personnel | scp_spawn_d | Red
+Chaos Insurgency Agent | scp_spawn_chaos | Red
+Scientist | scp_spawn_s | Blue
+Facility Guard | scp_spawn_g | Blue
+Nine-Tailed Fox (All Ranks) | scp_spawn_mtf | Blue
+SCP-049 | scp_spawn_049 | Red
+SCP-076-2 | scp_spawn_076 | Red
+SCP-096 | scp_spawn_096 | Red
+SCP-106 | scp_spawn_106 | Red
+SCP-173 | scp_spawn_173 | Red
+SCP-939 | scp_spawn_939 | Red
