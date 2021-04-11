@@ -1,5 +1,5 @@
 # Escape Zones
-Escape zones are necessary is a rescue mode map. They're simple enough to add. To consider a Scientist or Class-D Personal escaped, `TF_COND_TELEPORTED ` (or condition 6) needs to be applied. This can be done with entities such as `trigger_add_tf_player_condition`. You can apply a team filter like `filter_activator_tfteam`. 
+Escape zones are necessary is a rescue mode map. They're simple enough to add. To consider a Scientist or Class-D Personal escaped, `TF_COND_TELEPORTED` (or condition 6) needs to be applied. This can be done with entities such as `trigger_add_tf_player_condition`. You can apply a team filter like `filter_activator_tfteam`. 
 
 
 # Filter Logic
@@ -108,6 +108,16 @@ scp_removecard | Removes a keycard a player is holding or every keycard in a pla
 scp_roundend | | Team 1 Won (Class-D) | Team 2 Won (MTF) | Team 3 Won (SCPs) | Stalemate
 scp_startmusic | Starts or restarts plugin music for all players
 scp_upgrade | Opens SCP-914 menu for upgrading held item for the player
+
+
+# SCP Logic
+Some SCPs have special logic attached to them that the map can detect and use. An example of this would be SCP-106 having an attack that sends players to his pocket dimension. A map maker would need to create this environment, of course not required but recommended with how some SCPs work.
+
+Classes | Logic Description
+------- | -----------------
+SCP-076 | When SCP-076 enters his rage state, he is able to break down doors and other breakables. Detection for this is checking for condition `TF_COND_ENERGY_BUFF` (or 19) via `filter_tf_condition`.
+SCP-096 | When SCP-096 enters his rage state, he is able to break down doors and open big gates. Detection for this is checking for condition `TF_COND_ENERGY_BUFF` (or 19) via `filter_tf_condition`.
+SCP-106 | When SCP-106 hits a player, the player is sent to his pocket dimension which usually consists of 8 hallways with only one of them teleporting the player to SCP-106's containment chamber while the rest instantly kill the player. A `info_target` with a targetname `scp_pocket` will be the location in which the player teleports to, there can be more than one location.
 
 
 # Spawn Points
