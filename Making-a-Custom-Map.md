@@ -28,24 +28,30 @@ Machete | 30758 | Prinny Machete |  | Able to backstab
 Wooden Club | 325 | Boston Baser |  | Highest fire rate but lowest damage
 Meat | 1013 | Ham Shank |  | Doubled random crit chance
 Disarmer | 954 | Memory Maker |  | Able to disarm players
-COM-15 Sidearm | 773 | Pretty Boy's Pocket Pistol |  | Early basic pistol, useful as the first weapon Class-D or Scientists will pick up
-USP | 209 | Pistol |  | A rarer but heavier pistol, less common that it's sister but reliable and accurate
-MP7 | 751 | Cleaner's Carbine |  | A weapon Guards spawn with, a weak automatic weapon
-Project 90 | 1150 | Quickiebomb Launcher |  | A weapon MTF Cadets spawn with, a slightly more powerful automatic weapon
+COM-15 | 773 | Pretty Boy's Pocket Pistol |  | Early basic pistol, useful as the first weapon Class-D or Scientists will pick up
+COM-18 | 209 | Pistol |  | A rarer but heavier pistol, less common that it's sister but reliable and accurate
+MP7 | FSP-9 | Cleaner's Carbine |  | A weapon Guards spawn with, a weak automatic weapon
+Crossvec | 203 | SMG |  | A weapon MTF Privates spawn with, a slightly more powerful automatic weapon
 MTF-E11-SR | 425 | Family Business |  | A weapon other MTF classes spawn with, a powerful automatic weapon but has it's own unique bullet type
+AK | 1153 | Panic Attack | | A weapon Chaos Insurgency Rifleman spawn with, a good automatic weapon, not something you would find in a normal SCP facility
+Shotgun | 200 | Scattergun | | A weapon Chaos Insurgency Rifleman spawn with, a heavy single-shot weapon, not something you would find in a normal SCP facility
+Revolver | 66 | Ambassador | | A weapon Chaos Insurgency Rifleman spawn with, a precision single-shot weapon, not something you would find in a normal SCP facility
 Logicer | 415 | Reserve Shooter |  | A weapon Chaos Insurgency spawn with, a very powerful automatic weapon but halved damage against SCPs
 Shotgun | 199 | Shotgun |  | A unused weapon but deals high amount of damage up close
-Flash Grenade | 1151 | Iron Bomber |  | A grenade that deals little damage but blinds players it hits
-Fragmentation Grenade | 308 | Loch-n-Load |  | A grenade that deals high amount of damage but arms slower
+Flash Grenade | 1151 | Iron Bomber |  | A grenade that deals no damage but blinds players it hits
+High-Explosive Grenade | 308 | Loch-n-Load |  | A grenade that deals high amount of damage but arms slower
 Micro H.I.D. | 594 | Phlogistinator |  | A single instance weapon usually locked behind a Tier 3 Armory that as a slower charge up but deals massive damage
+"Smoothy Maker" | 205 | Rocket Launcher |  | An unused weapon that can nuke an entire large room in a single rocket
+Minigun | 15 | Minigun | | A powerful minigun used on the official map Frostbite that is spawned with Chaos Insurgency Elite
+Project 90 | 1150 | Quickiebomb Launcher |  | Same stats to the Crossvec, previously used version of the weapon
 Janitor Keycard | 30001 | models/scp_sl/keycard.mdl | 3 | Can open SCP-914
 Scientist Keycard | 30002 | models/scp_sl/keycard.mdl | 8 | Can open most SCP rooms
 Zone Manager Keycard | 30003 | models/scp_sl/keycard.mdl | 10 | Can open SCP-914 and checkpoints
 Research Supervisor Keycard | 30004 | models/scp_sl/keycard.mdl | 5 | Can open most SCP rooms and checkpoints
 Facility Guard Keycard | 30005 | models/scp_sl/keycard.mdl | 5 | Can open SCP-914, checkpoints, and Armory Tier 1
-MTF Cadet Keycard | 30006 | models/scp_sl/keycard.mdl | 9 | Can open most SCP rooms, checkpoints, and Armory Tier 1
-MTF Lieutenant Keycard | 30007 | models/scp_sl/keycard.mdl | 4 | Can open most SCP rooms, checkpoints, exits, and Armory Tier 2
-MTF Commander Keycard | 30008 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
+MTF Private Keycard | 30006 | models/scp_sl/keycard.mdl | 9 | Can open most SCP rooms, checkpoints, and Armory Tier 1
+MTF Sergeant Keycard | 30007 | models/scp_sl/keycard.mdl | 4 | Can open most SCP rooms, checkpoints, exits, and Armory Tier 2
+MTF Captain Keycard | 30008 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
 Containment Engineer Keycard | 30009 | models/scp_sl/keycard.mdl | 0 | Can open all SCP rooms, checkpoints, intercom, and warhead
 Facility Manager Keycard | 30010 | models/scp_sl/keycard.mdl | 1 | Can open all SCP rooms, checkpoints, exists, intercom, and warhead
 Chaos Insurgency Access Device | 30011 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
@@ -56,9 +62,11 @@ Adrenaline | 30015 | models/weapons/c_models/c_uberneedle/c_uberneedle.mdl |  | 
 Radio | 30016 | models/weapons/w_models/w_sd_sapper.mdl |  | Allows speaking to other players also using radio in a longer distance
 SCP-500 | 30017 | models/items/medkit_small.mdl |  | Instantly restores full health, small health regeneration, and removes some effects
 SCP-207 | 47 | Bonk! The Atomic Punch | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
-SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | Placeholder until actual logic is added
+SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | A throwable bouncing ball that speeds up rapidly that can damage players until it explodes
 SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisible when used, able to be reused with a cooldown
-
+Light Armor | 30019 | models/weapons/c_models/c_buffpack/c_buffpack.mdl | | Armor that Facility Guards spawn with that has little protect but no downsides
+Combat Armor | 30020 | models/weapons/c_models/c_shogun_warpack/c_shogun_warpack.mdl | | Armor that majority of combat classes spawn with that has more protect, reserve ammo, and in consuming more sprint
+Heavy Armor | 30021 | models/workshop/weapons/c_models/c_battalion_buffpack/c_battalion_buffpack.mdl | | Armor that higher-up classes spawn with that has massive protection but slows you down the most
 
 # Keycards
 Keycards can be used to lock specific areas until a player has a valid keycard for it. A `logic_relay` with a `targetname` called `scp_access_#` with # being the access index. `Trigger` this entity with the player as the activator will return `OnUser1` through `OnUser4`. `OnUser1` if the player have access to level 1, `OnUser2` if the player have access to level 2, `OnUser3` if the player have access to level 3, `OnUser4` if the player does not have any acesss.
@@ -81,9 +89,9 @@ Scientist | 2 | 0 | No | No | No | No
 Zone Manager | 1 | 0 | No | No | Yes | No
 Research Supervisor | 2 | 0 | No | No | Yes | No
 Facility Guard | 1 | 1 | No | No | Yes | No
-MTF Cadet | 2 | 1 | No | No | Yes | No
-MTF Lieutenant | 2 | 2 | Yes | No | Yes | No
-MTF Commander | 2 | 3 | Yes | No | Yes | Yes
+MTF Private | 2 | 1 | No | No | Yes | No
+MTF Sergeant | 2 | 2 | Yes | No | Yes | No
+MTF Captain | 2 | 3 | Yes | No | Yes | Yes
 Containment Engineer | 3 | 0 | No | Yes | Yes | Yes
 Facility Manager | 3 | 0 | Yes | Yes | Yes | Yes
 Chaos Insurgency Access Device | 2 | 3 | Yes | No | Yes | Yes
@@ -102,9 +110,13 @@ scp_endmusic | Stops and pause plugin music for all players
 scp_escapepocket | Gives the achievement for escaping SCP-106's pocket dimension to the player
 scp_femur | Kills SCP-106 and gives the achievement for doing so to all alive human players
 scp_floor_# | Changes the floor music the player is on with # being the floor number
+scp_giveitem_# | Gives an item to the player, see [Items](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Default-Table "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
 scp_intercom | Player is able to speak to all players, regardless of range, for 15 seconds
 scp_nuke | Gives the achievement for surviving an Alpha Warhead to all alive players
+scp_nukecancel | Gives the achievement for disarming Alpha Warhead within the last 15 seconds
+scp_printer | Opens Printer menu for duplicating held keycards
 scp_removecard | Removes a keycard a player is holding or every keycard in a player's inventory
+scp_removeitem_# | Removes an item from the player, see [Items](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map#Default-Table "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki")
 scp_roundend | | Team 1 Won (Class-D) | Team 2 Won (MTF) | Team 3 Won (SCPs) | Stalemate
 scp_startmusic | Starts or restarts plugin music for all players
 scp_upgrade | Opens SCP-914 menu for upgrading held item for the player
@@ -127,20 +139,21 @@ Each class as their own specific spawn point they'll go to upon spawning in.
 Normal spawn points are still necessary as a player will spawn at that point before teleporting to their respective spawn point. `info_target` is used to set spawn points of specific classes, like normal spawn points, they should be slightly above the ground to prevent clipping into the ground. The entity's `targetname` determines which class should spawn at that point. Names are specified in the plugin's config and can be changed per map for anything custom.
 
 ## In Config
-Each class has a set spawn point, if left blank, it'll default to a normal spawn point. The `"spawn"` key specify the `targetname` of the entity it'll check for, if multiple matches are found, it'll choose one at random for the player. A `StrContains` check will be used so it can find similar matches. _For example: An entity named `scp_spawn_scientist` will match with `scp_spawn_s`._ It is possible to modify spawn points by deleting/creating entities as it only checks when a player spawns in and goes to a specific spawn point.
+Each class has a set spawn point, if left blank, it'll default to a normal spawn point. The `"spawn"` key specify the `targetname` of the entity it'll check for, if multiple matches are found, it'll choose one at random for the player. A `StrContains` check will be used so it can find similar matches. _For example: An entity named `scp_spawn_scientist` will match with `scp_spawn_sci`._ It is possible to modify spawn points by deleting/creating entities as it only checks when a player spawns in and goes to a specific spawn point.
 
 ## Default Table
 Classes | Info Target Name | Team Spawn
 ------- | ---------------- | ----------
 Spectator | | Blue
-Class-D Personnel | scp_spawn_d | Red
+Class-D Personnel | scp_spawn_dboi | Red
 Chaos Insurgency Agent | scp_spawn_chaos | Red
-Scientist | scp_spawn_s | Blue
-Facility Guard | scp_spawn_g | Blue
+Scientist | scp_spawn_sci | Blue
+Facility Guard | scp_spawn_guard | Blue
 Nine-Tailed Fox (All Ranks) | scp_spawn_mtf | Blue
 SCP-049 | scp_spawn_049 | Red
 SCP-076-2 | scp_spawn_076 | Red
 SCP-096 | scp_spawn_096 | Red
 SCP-106 | scp_spawn_106 | Red
 SCP-173 | scp_spawn_173 | Red
+SCP-457 | scp_spawn_457 | Red
 SCP-939 | scp_spawn_939 | Red
