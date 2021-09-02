@@ -20,48 +20,46 @@ The index specified in the config is what to use for your map items. `"model"` k
 ## Default Table
 Item | Index | Model | Skin | Info
 ---- | ----- | ----- | ---- | ----
-Fireaxe | 192 | Fireaxe |   | Highest damage but lowest fire rate
-Wrench | 197 | Wrench |  | Functions like live TF2 wrench with friendly buildings
-Sledge Hammer | 153 | Homewrecker |  | High damage against breakables
-Frying Pan | 264 | Frying Pan |  | Loud
-Machete | 30758 | Prinny Machete |  | Able to backstab
-Wooden Club | 325 | Boston Baser |  | Highest fire rate but lowest damage
-Meat | 1013 | Ham Shank |  | Doubled random crit chance
-Disarmer | 954 | Memory Maker |  | Able to disarm players
-COM-15 | 773 | Pretty Boy's Pocket Pistol |  | Early basic pistol, useful as the first weapon Class-D or Scientists will pick up
-COM-18 | 209 | Pistol |  | A rarer but heavier pistol, less common that it's sister but reliable and accurate
-MP7 | FSP-9 | Cleaner's Carbine |  | A weapon Guards spawn with, a weak automatic weapon
-Crossvec | 203 | SMG |  | A weapon MTF Privates spawn with, a slightly more powerful automatic weapon
-MTF-E11-SR | 425 | Family Business |  | A weapon other MTF classes spawn with, a powerful automatic weapon but has it's own unique bullet type
-AK | 1153 | Panic Attack | | A weapon Chaos Insurgency Rifleman spawn with, a good automatic weapon, not something you would find in a normal SCP facility
-Shotgun | 200 | Scattergun | | A weapon Chaos Insurgency Rifleman spawn with, a heavy single-shot weapon, not something you would find in a normal SCP facility
-Revolver | 66 | Ambassador | | A weapon Chaos Insurgency Rifleman spawn with, a precision single-shot weapon, not something you would find in a normal SCP facility
-Logicer | 415 | Reserve Shooter |  | A weapon Chaos Insurgency spawn with, a very powerful automatic weapon but halved damage against SCPs
-Shotgun | 199 | Shotgun |  | A unused weapon but deals high amount of damage up close
-Flash Grenade | 1151 | Iron Bomber |  | A grenade that deals no damage but blinds players it hits
-High-Explosive Grenade | 308 | Loch-n-Load |  | A grenade that deals high amount of damage but arms slower
-Micro H.I.D. | 594 | Phlogistinator |  | A single instance weapon usually locked behind a Tier 3 Armory that as a slower charge up but deals massive damage
-"Smoothy Maker" | 205 | Rocket Launcher |  | An unused weapon that can nuke an entire large room in a single rocket
-Minigun | 15 | Minigun | | A powerful minigun used on the official map Frostbite that is spawned with Chaos Insurgency Elite
-Project 90 | 1150 | Quickiebomb Launcher |  | Same stats to the Crossvec, previously used version of the weapon
+Fireaxe | 192 | models/weapons/c_models/c_fireaxe_pyro/c_fireaxe_pyro.mdl |   | Highest damage but lowest fire rate
+Wrench | 197 | models/weapons/c_models/c_wrench/c_wrench.mdl |  | Functions like live TF2 wrench with friendly buildings
+Sledge Hammer | 153 | models/weapons/c_models/c_sledgehammer/c_sledgehammer.mdl |  | High damage against breakables
+Frying Pan | 264 | models/weapons/c_models/c_frying_pan/c_frying_pan.mdl |  | Loud
+Machete | 30758 | models/workshop_partner/weapons/c_models/c_prinny_knife/c_prinny_knife.mdl |  | Able to backstab
+Wooden Club | 325 | models/weapons/c_models/c_boston_basher/c_boston_basher.mdl |  | Highest fire rate but lowest damage
+Meat | 1013 | models/weapons/c_models/c_ham/c_ham.mdl |  | Doubled random crit chance
+Disarmer | 954 | models/weapons/c_models/c_8mm_camera/c_8mm_camera.mdl |  | Able to disarm players
+COM-15 | 773 | models/weapons/c_models/c_pep_pistol/c_pep_pistol.mdl |  | Early basic pistol, useful as the first weapon Class-D or Scientists will pick up
+COM-18 | 209 | models/weapons/c_models/c_pistol/c_pistol.mdl |  | A rarer but heavier pistol, less common that it's sister but reliable and accurate
+FSP-9 | 751 | models/weapons/c_models/c_pro_smg/c_pro_smg.mdl |  | A weapon Guards spawn with, a weak automatic weapon
+Crossvec | 203 | models/weapons/c_models/c_smg/c_smg.mdl |  | A weapon MTF Privates spawn with, a slightly more powerful automatic weapon
+MTF-E11-SR | 425 | models/weapons/c_models/c_russian_riot/c_russian_riot.mdl |  | A weapon other MTF classes spawn with, a powerful automatic weapon but has it's own unique bullet type
+AK | 1153 | models/workshop/weapons/c_models/c_trenchgun/c_trenchgun.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a good automatic weapon, not something you would find in a normal SCP facility
+Shotgun | 200 | models/weapons/c_models/c_scattergun.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a heavy single-shot weapon, not something you would find in a normal SCP facility
+Revolver | 66 | models/weapons/c_models/c_ambassador/c_ambassador.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a precision single-shot weapon, not something you would find in a normal SCP facility
+Logicer | 415 | models/weapons/c_models/c_reserve_shooter/c_reserve_shooter.mdl |  | A weapon Chaos Insurgency spawn with, a very powerful automatic weapon but halved damage against SCPs
+Flash Grenade | 58 | models/workshop/weapons/c_models/c_quadball/w_quadball_grenade.mdl | 1 | A grenade that deals no damage but blinds players it hits
+High-Explosive Grenade | 1083 | models/weapons/w_models/w_grenade_grenadelauncher.mdl | 0 | A grenade that deals high amount of damage but arms slower
+Micro H.I.D. | 594 | models/workshop/weapons/c_models/c_drg_phlogistinator/c_drg_phlogistinator.mdl |  | A single instance weapon usually locked behind a Tier 3 Armory that as a slower charge up but deals massive damage
+"Smoothy Maker" | 205 | models/weapons/c_models/c_rocketlauncher/c_rocketlauncher.mdl |  | An unused weapon that can nuke an entire large room in a single rocket
+Minigun | 15 | models/weapons/c_models/c_minigun/c_minigun.mdl | | A powerful minigun used on the official map Frostbite that is spawned with Chaos Insurgency Elite
 Janitor Keycard | 30001 | models/scp_sl/keycard.mdl | 3 | Can open SCP-914
 Scientist Keycard | 30002 | models/scp_sl/keycard.mdl | 8 | Can open most SCP rooms
 Zone Manager Keycard | 30003 | models/scp_sl/keycard.mdl | 10 | Can open SCP-914 and checkpoints
 Research Supervisor Keycard | 30004 | models/scp_sl/keycard.mdl | 5 | Can open most SCP rooms and checkpoints
-Facility Guard Keycard | 30005 | models/scp_sl/keycard.mdl | 5 | Can open SCP-914, checkpoints, and Armory Tier 1
+Facility Guard Keycard | 30005 | models/scp_sl/keycard.mdl | 2 | Can open SCP-914, checkpoints, and Armory Tier 1
 MTF Private Keycard | 30006 | models/scp_sl/keycard.mdl | 9 | Can open most SCP rooms, checkpoints, and Armory Tier 1
 MTF Sergeant Keycard | 30007 | models/scp_sl/keycard.mdl | 4 | Can open most SCP rooms, checkpoints, exits, and Armory Tier 2
 MTF Captain Keycard | 30008 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
 Containment Engineer Keycard | 30009 | models/scp_sl/keycard.mdl | 0 | Can open all SCP rooms, checkpoints, intercom, and warhead
-Facility Manager Keycard | 30010 | models/scp_sl/keycard.mdl | 1 | Can open all SCP rooms, checkpoints, exists, intercom, and warhead
+Facility Manager Keycard | 30010 | models/scp_sl/keycard.mdl | 1 | Can open all SCP rooms, checkpoints, exits, intercom, and warhead
 Chaos Insurgency Access Device | 30011 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
 O5 Keycard | 30012 | models/scp_sl/keycard.mdl | 7 | Can open **everything**
 Pain Killer | 30013 | models/items/medkit_small.mdl |  | Gives a small health regeneration over time when used
-Health Kit | 30014 | Medium Health Kit |  | Places a medium health kit down, used to restore half health
+Health Kit | 30014 | models/items/medkit_medium.mdl |  | Places a medium health kit down, used to restore half health
 Adrenaline | 30015 | models/weapons/c_models/c_uberneedle/c_uberneedle.mdl |  | Gives unlimited sprinting and resistance when used
 Radio | 30016 | models/weapons/w_models/w_sd_sapper.mdl |  | Allows speaking to other players also using radio in a longer distance
 SCP-500 | 30017 | models/items/medkit_small.mdl |  | Instantly restores full health, small health regeneration, and removes some effects
-SCP-207 | 47 | Bonk! The Atomic Punch | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
+SCP-207 | 47 | models/weapons/c_models/c_energy_drink/c_energy_drink.mdl | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
 SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | A throwable bouncing ball that speeds up rapidly that can damage players until it explodes
 SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisible when used, able to be reused with a cooldown
 Light Armor | 30019 | models/weapons/c_models/c_buffpack/c_buffpack.mdl | | Armor that Facility Guards spawn with that has little protect but no downsides
