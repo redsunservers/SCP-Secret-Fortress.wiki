@@ -1,0 +1,4 @@
+# Introduction
+You are able to make your own gamemode using SCP: Secret Fortress as a base. Many aspects of the plugin can be changed and modified such a gamerules, items, classes, etc. Some core aspects of the plugin may still exist as hardcoded features, with that it may be best to make a new gamemode from starch, suggest a change via a Pull Request, or fork the plugin. If you wish to just change the current gamemode aspects, see [Making a Custom Map](https://github.com/Batfoxkid/SCP-Secret-Fortress/wiki/Making-a-Custom-Map "Making a Custom Map • Batfoxkid/SCP-Secret-Fortress Wiki").
+
+_This is a placeholder as this will go into depth about configuration and making new logic through added subfile._
