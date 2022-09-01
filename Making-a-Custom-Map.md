@@ -33,10 +33,10 @@ COM-18 | 209 | models/weapons/c_models/c_pistol/c_pistol.mdl |  | A rarer but he
 FSP-9 | 751 | models/weapons/c_models/c_pro_smg/c_pro_smg.mdl |  | A weapon Guards spawn with, a weak automatic weapon
 Crossvec | 203 | models/weapons/c_models/c_smg/c_smg.mdl |  | A weapon MTF Privates spawn with, a slightly more powerful automatic weapon
 MTF-E11-SR | 425 | models/weapons/c_models/c_russian_riot/c_russian_riot.mdl |  | A weapon other MTF classes spawn with, a powerful automatic weapon but has it's own unique bullet type
-AK | 1153 | models/workshop/weapons/c_models/c_trenchgun/c_trenchgun.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a good automatic weapon, not something you would find in a normal SCP facility
-Shotgun | 200 | models/weapons/c_models/c_scattergun.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a heavy single-shot weapon, not something you would find in a normal SCP facility
-Revolver | 66 | models/weapons/c_models/c_ambassador/c_ambassador.mdl | | A weapon Chaos Insurgency Rifleman spawn with, a precision single-shot weapon, not something you would find in a normal SCP facility
-Logicer | 415 | models/weapons/c_models/c_reserve_shooter/c_reserve_shooter.mdl |  | A weapon Chaos Insurgency spawn with, a very powerful automatic weapon but halved damage against SCPs
+AK | 1153 | models/workshop/weapons/c_models/c_trenchgun/c_trenchgun.mdl | | A weapon Chaos Insurgency Riflemann spawn with, a good automatic weapon, not something you would find in a normal SCP facility
+Shotgun | 200 | models/weapons/c_models/c_scattergun.mdl | | A weapon Chaos Insurgency Marauder spawn with, a heavy single-shot weapon, not something you would find in a normal SCP facility
+Revolver | 61 | models/weapons/c_models/c_ambassador/c_ambassador.mdl | | A weapon Chaos Insurgency Marauder spawn with, a precision single-shot weapon, not something you would find in a normal SCP facility
+Logicer | 415 | models/weapons/c_models/c_reserve_shooter/c_reserve_shooter.mdl |  | A weapon Chaos Insurgency Repressor spawn with, a very powerful automatic weapon but halved damage against SCPs
 Flash Grenade | 58 | models/workshop/weapons/c_models/c_quadball/w_quadball_grenade.mdl | 1 | A grenade that deals no damage but blinds players it hits
 High-Explosive Grenade | 1083 | models/weapons/w_models/w_grenade_grenadelauncher.mdl | 0 | A grenade that deals high amount of damage but arms slower
 Micro H.I.D. | 594 | models/workshop/weapons/c_models/c_drg_phlogistinator/c_drg_phlogistinator.mdl |  | A single instance weapon usually locked behind a Tier 3 Armory that as a slower charge up but deals massive damage
@@ -55,11 +55,11 @@ Facility Manager Keycard | 30010 | models/scp_sl/keycard.mdl | 1 | Can open all 
 Chaos Insurgency Access Device | 30011 | models/scp_sl/keycard.mdl | 6 | Can open most SCP rooms, checkpoints, exits, intercom, and Armory Tier 3
 O5 Keycard | 30012 | models/scp_sl/keycard.mdl | 7 | Can open **everything**
 Pain Killer | 30013 | models/items/medkit_small.mdl |  | Gives a small health regeneration over time when used
-Health Kit | 30014 | models/items/medkit_medium.mdl |  | Places a medium health kit down, used to restore half health
+Health Kit | 30014 | models/items/medkit_medium.mdl |  | used to restore half health
 Adrenaline | 30015 | models/weapons/c_models/c_uberneedle/c_uberneedle.mdl |  | Gives unlimited sprinting and resistance when used
 Radio | 30016 | models/weapons/w_models/w_sd_sapper.mdl |  | Allows speaking to other players also using radio in a longer distance
 SCP-500 | 30017 | models/items/medkit_small.mdl |  | Instantly restores full health, small health regeneration, and removes some effects
-SCP-207 | 47 | models/weapons/c_models/c_energy_drink/c_energy_drink.mdl | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
+SCP-207 | 46 | models/weapons/c_models/c_energy_drink/c_energy_drink.mdl | 0 |  Gives unlimited sprinting, increases base movement speed, small health degeneration
 SCP-018 | 30018 | models/weapons/c_models/c_xms_festive_ornament.mdl | 0 | A throwable bouncing ball that speeds up rapidly that can damage players until it explodes
 SCP-268 | 107 | models/player/items/scout/newsboy_cap.mdl |  | Able to become invisible when used, able to be reused with a cooldown
 Light Armor | 30019 | models/weapons/c_models/c_buffpack/c_buffpack.mdl | | Armor that Facility Guards spawn with that has little protect but no downsides
